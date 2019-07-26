@@ -1,4 +1,6 @@
-The UI for the application is similar to that of [codenames online](https://www.horsepaste.com/)
+The UI for the application is similar to that of [codenames online](https://www.horsepaste.com/).
+
+The application should be usable on screens as big as TVs and as small as mobile devices.
 
 ## Home page:
 * Should include the name of the game "MadGab"
@@ -13,17 +15,19 @@ The lifecycle for a turn is as follows:
 3. Game over. When the game finish criteria has been reached, information on the final score and who won.
 
 ### Idle View
-Should contain the score, whose turn is coming up, an option to switch guesser and checker views (described below), and a button to start the turn.
+Should contain the score, whose turn is coming up, and an option to switch guesser and checker views (described below). If the current person is on the guesser view, there should be a button to start the turn.
 
 ### Active view
 Like codenames, this page will contain two different views, guesser and checker.
 Both views should have:
 * What team's turn it is
 * The score
+* A button to end the turn early
 
 #### Guesser view
 * The current "MadGabbed" word
 * A button to pass on the current word. Will call the backend to generate a new word
+* A timer counting down to the end of the turn. This will only appear on the person who hit the start turn button.
 
 #### Checker view
 * The original word
