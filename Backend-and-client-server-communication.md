@@ -12,9 +12,9 @@ The client can trigger a number of named events, described below. NO MATTER WHAT
 
 * 'start_turn': Notifies the server to start the given turn. Requires no data outside of the game name.
 
-* 'new_word': Tells the server to generate a new word. Requires a boolean parameter called ‘correct’ indicating whether the user passed on the word, or guessed correctly. Should also contain a variable called ‘timer’ indicating the number of seconds left in the turn.
+* 'new_word': Tells the server to generate a new word. Requires a boolean parameter called ‘correct’ indicating whether the user passed on the word, or guessed correctly. Should not be called if the if the user is at max word capacity for the round, doing so will raise an error.
 
-* ‘end_turn': Call when a given turn is over. Is triggered by either the timer running out or the user manually ending the turn.
+* ‘end_turn': Call when a given turn is over. Is triggered by either the timer running out, the user manually ending the turn, or the user providing feedback on the last word of the turn. Requires a parameter called 'correct' indicating whether they got the current word correct. Should also contain a variable called ‘timer’ indicating the number of seconds left in the turn.
 
 * ‘steal’: Called when the other team successfully steals points. Requires a parameter called ‘points’ which is added to the non-active team’s score.
 
