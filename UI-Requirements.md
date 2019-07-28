@@ -6,6 +6,8 @@ The application should be usable on screens as big as TVs and as small as mobile
 * Should include the name of the game "MadGab"
 * Should include a collapsable description of the game and it's rules
 * Should contain an input box where users can input the name of their game
+* Should have an option to select between easy or hard.
+* Should have an option to select categories of clues.
 
 ## Game page:
 
