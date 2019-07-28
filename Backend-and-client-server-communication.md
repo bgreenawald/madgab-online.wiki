@@ -20,6 +20,8 @@ The client can trigger a number of named events, described below. NO MATTER WHAT
 
 * 'new_game': Starts a new game.
 
+* 'toggle_difficulty': Toggles the difficulty of the game. Does not cause the board to re-render.
+
 ## Server events:
 
 The server maintains the complete state of each game. The fields for a given game are listed below:
@@ -54,6 +56,8 @@ The server only triggers a single event called ‘render_board’ This method is
         "win_threshold": self.win_threshold,
         "words_per_turn": self.words_per_turn,
         "seconds_per_turn": self.seconds_per_turn,
+        "difficulty": self.difficulty,
+
 
         # Game state
         "team_1_score": self.team_1_score,
