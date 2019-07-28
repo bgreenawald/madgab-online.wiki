@@ -20,7 +20,7 @@ The client can trigger a number of named events, described below. NO MATTER WHAT
 
 * 'new_game': Starts a new game.
 
-* 'toggle_difficulty': Toggles the difficulty of the game. Does not cause the board to re-render.
+* 'toggle_difficulty': Toggles the difficulty of the game.
 
 ## Server events:
 
