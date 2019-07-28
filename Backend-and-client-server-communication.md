@@ -4,7 +4,7 @@ The general architecture of the application is a mixture of event-driven program
 
 ## Client events:
 
-The client can trigger a number of named events, described below. NO MATTER WHAT EVENT IS CALLED, EACH EVENT SHOULD PASS THE NAME OF THE GAME NO MATTER WHAT. The name of the game is the last section of the URL. This should just be a parameter called 'name'. Without this information, the back end cannot return the correct game. Each event also excepts some data about what action just occurred. The client events are detailed below:
+The client can trigger a number of named events, described below. NO MATTER WHAT EVENT IS CALLED, EACH EVENT SHOULD PASS THE NAME OF THE GAME NO MATTER WHAT. If this variable is not provided, a message will be printed on the server and nothing else will happen. The client will receive no response, not even an error. The name of the game is the last section of the URL. This should just be a parameter called 'name'. Without this information, the back end cannot return the correct game. Each event also excepts some data about what action just occurred. The client events are detailed below:
 
 * 'join': Should be called when the user first connects. Puts the user in the appropriate room for the game.
 
