@@ -6,8 +6,6 @@ The application should be usable on screens as big as TVs and as small as mobile
 * Should include the name of the game "MadGab"
 * Should include a collapsable description of the game and it's rules
 * Should contain an input box where users can input the name of their game
-* Should have an option to select between easy or hard.
-* Should have an option to select categories of clues.
 
 ## Game page:
 
@@ -15,6 +13,10 @@ The lifecycle for a turn is as follows:
 1. Idle. Either the game is just booting up or the last teams turn just ended.
 2. Active. A turn is currently active (the duration of a turn is monitored on the backend. Unfortunately, it will probably be too hard an accurate indicator of this on the front end, so when a turn is over, it will automatically switch back to the idle view for the next teams turn.)
 3. Game over. When the game finish criteria has been reached, information on the final score and who won.
+
+All of the following views should contain the following options
+1. Option to switch between the guesser and checker views
+2. Option to toggle difficult of the game
 
 ### Idle View
 Should contain the score, whose turn is coming up, and an option to switch guesser and checker views (described below). If the current person is on the guesser view, there should be a button to start the turn.
